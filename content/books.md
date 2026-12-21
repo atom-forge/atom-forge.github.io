@@ -16,6 +16,8 @@ books:
     slug: "rpc"
   - source: "14baa1e833c9cd28f4f65e6c50af191aacabea0b@github.com/atom-forge/svelte-helpers/book/book.md"
     slug: "svelte-helpers"
+  - source: "2b702bed3d4fa22d4313443946fbbaf2c83038b1@github.com/atom-forge/ship/book/book.md"
+    slug: "ship"
 ---
 # AtomForge
 
