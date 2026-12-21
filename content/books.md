@@ -12,6 +12,8 @@ books:
     slug: "env-reader"
   - source: "040a29318dc1a2eb19f4e61b70bfabbcd1d34491@github.com/atom-forge/laminar/book/book.md"
     slug: "laminar"
+  - source: "03b5ee5ac7bf12eeeabc4b5901cf9bec3048ca68@github.com/atom-forge/rpc/book/book.md"
+    slug: "rpc"
 ---
 # AtomForge
 
