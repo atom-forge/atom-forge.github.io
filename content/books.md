@@ -14,6 +14,8 @@ books:
     slug: "laminar"
   - source: "03b5ee5ac7bf12eeeabc4b5901cf9bec3048ca68@github.com/atom-forge/rpc/book/book.md"
     slug: "rpc"
+  - source: "14baa1e833c9cd28f4f65e6c50af191aacabea0b@github.com/atom-forge/svelte-helpers/book/book.md"
+    slug: "svelte-helpers"
 ---
 # AtomForge
 
