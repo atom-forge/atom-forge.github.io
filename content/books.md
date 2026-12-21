@@ -16,7 +16,7 @@ books:
     slug: "env-reader"
   - source: "8dc2928f8e95fd50c6a20d93cf4bdccc00e9be18@github.com/atom-forge/rpc/book/book.md"
     slug: "rpc"
-  - source: "14baa1e833c9cd28f4f65e6c50af191aacabea0b@github.com/atom-forge/svelte-helpers/book/book.md"
+  - source: "ea619960344f579b47bc15e96e7737b63f4f70ba@github.com/atom-forge/svelte-helpers/book/book.md"
     slug: "svelte-helpers"
   - source: "2b702bed3d4fa22d4313443946fbbaf2c83038b1@github.com/atom-forge/ship/book/book.md"
     slug: "ship"
