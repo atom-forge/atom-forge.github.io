@@ -14,7 +14,7 @@ books:
     slug: "date-format"
   - source: "5de935e96065bae4d7a831b93a09dd2cbb781703@github.com/atom-forge/env-reader/book/book.md"
     slug: "env-reader"
-  - source: "03b5ee5ac7bf12eeeabc4b5901cf9bec3048ca68@github.com/atom-forge/rpc/book/book.md"
+  - source: "8dc2928f8e95fd50c6a20d93cf4bdccc00e9be18@github.com/atom-forge/rpc/book/book.md"
     slug: "rpc"
   - source: "14baa1e833c9cd28f4f65e6c50af191aacabea0b@github.com/atom-forge/svelte-helpers/book/book.md"
     slug: "svelte-helpers"
