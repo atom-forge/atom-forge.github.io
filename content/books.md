@@ -8,6 +8,8 @@ books:
     slug: "brickee"
   - source: "084868e096d0529bb383316ea3ece6fd315cfc3b@github.com/atom-forge/date-format/book/book.md"
     slug: "date-format"
+  - source: "5de935e96065bae4d7a831b93a09dd2cbb781703@github.com/atom-forge/env-reader/book/book.md"
+    slug: "env-reader"
 ---
 # AtomForge
 
