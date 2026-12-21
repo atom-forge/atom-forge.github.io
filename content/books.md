@@ -19,6 +19,7 @@ books:
   - source: "2b702bed3d4fa22d4313443946fbbaf2c83038b1@github.com/atom-forge/ship/book/book.md"
     slug: "ship"
   - "8ed0aa84fcb20016e2837748310bbc1f3b1a9adb@github.com/atom-forge/bookmd-man/book/en/book.md"
+  - "8ed0aa84fcb20016e2837748310bbc1f3b1a9adb@github.com/atom-forge/bookmd-man/book/hu/book.md"
 ---
 # AtomForge
 
