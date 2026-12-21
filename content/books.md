@@ -4,6 +4,8 @@ books:
     slug: "ui"
   - source: "80d24eedb8b166089527b5309272a1f6328c7fcd@github.com/atom-forge/attachment/book/book.md"
     slug: "attachment"
+  - source: "34521db17d735ce25ac2d07296099b3408954999@github.com/atom-forge/brickee/book/book.md"
+    slug: "brickee"
 ---
 # AtomForge
 
