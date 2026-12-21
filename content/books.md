@@ -5,6 +5,7 @@ books:
     slug: "ui"
   - source: "80d24eedb8b166089527b5309272a1f6328c7fcd@github.com/atom-forge/attachment/book/book.md"
     slug: "attachment"
+  - "7ec05926875c19469be97ef7d9e577b2db5303c3@github.com/atom-forge/expose/book/book.md"
   - source: "34521db17d735ce25ac2d07296099b3408954999@github.com/atom-forge/brickee/book/book.md"
     slug: "brickee"
   - source: "084868e096d0529bb383316ea3ece6fd315cfc3b@github.com/atom-forge/date-format/book/book.md"
@@ -19,7 +20,6 @@ books:
     slug: "svelte-helpers"
   - source: "2b702bed3d4fa22d4313443946fbbaf2c83038b1@github.com/atom-forge/ship/book/book.md"
     slug: "ship"
-  - "7ec05926875c19469be97ef7d9e577b2db5303c3@github.com/atom-forge/expose/book/book.md"
 ---
 # AtomForge
 
