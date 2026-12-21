@@ -6,6 +6,8 @@ books:
     slug: "attachment"
   - source: "34521db17d735ce25ac2d07296099b3408954999@github.com/atom-forge/brickee/book/book.md"
     slug: "brickee"
+  - source: "084868e096d0529bb383316ea3ece6fd315cfc3b@github.com/atom-forge/date-format/book/book.md"
+    slug: "date-format"
 ---
 # AtomForge
 
