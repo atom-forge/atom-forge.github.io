@@ -10,6 +10,8 @@ books:
     slug: "date-format"
   - source: "5de935e96065bae4d7a831b93a09dd2cbb781703@github.com/atom-forge/env-reader/book/book.md"
     slug: "env-reader"
+  - source: "040a29318dc1a2eb19f4e61b70bfabbcd1d34491@github.com/atom-forge/laminar/book/book.md"
+    slug: "laminar"
 ---
 # AtomForge
 
