@@ -73,8 +73,10 @@ books:
 ---
 # AtomForge
 
-Documentation of the AtomForge packages.
+AtomForge builds **applications and developer packages** for the web. This is the documentation.
+
+Each book covers one product: what it does, how to set it up and how to use it.
 
 ---
 
-♥ Enjoying the AtomForge packages? **[Support AtomForge](https://github.com/sponsors/atom-forge)** and help us keep building them.
+♥ Enjoying AtomForge? **[Support the project](https://github.com/sponsors/atom-forge)** and help keep it going.
