@@ -33,10 +33,6 @@ books:
   - source: "8dc2928f8e95fd50c6a20d93cf4bdccc00e9be18@github.com/atom-forge/rpc/book/book.md"
     slug: "rpc"
     version: "0.4.0"
-    archive:
-      - label: "v0.3"
-        version: "0.3.19"
-        source: "03b5ee5ac7bf12eeeabc4b5901cf9bec3048ca68@github.com/atom-forge/rpc/book/book.md"
   - source: "ea619960344f579b47bc15e96e7737b63f4f70ba@github.com/atom-forge/svelte-helpers/book/book.md"
     slug: "svelte-helpers"
     version: "0.0.5"
