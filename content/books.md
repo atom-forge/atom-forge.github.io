@@ -39,10 +39,6 @@ books:
   - source: "5de935e96065bae4d7a831b93a09dd2cbb781703@github.com/atom-forge/env-reader/book/book.md"
     slug: "env-reader"
     version: "0.2.0"
-    archive:
-      - label: "v0.1"
-        version: "0.1.6"
-        source: "53429238f62f58b6413924940d4744a0175f9ac9@github.com/atom-forge/env-reader/book/book.md"
   - source: "8dc2928f8e95fd50c6a20d93cf4bdccc00e9be18@github.com/atom-forge/rpc/book/book.md"
     slug: "rpc"
     version: "0.4.0"
