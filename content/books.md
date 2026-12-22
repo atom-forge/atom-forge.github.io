@@ -2,9 +2,9 @@
 books:
   - source: "371c985b194609324895b56ec7be5ed34cee15f3@github.com/atom-forge/bookmd-man/book/en/book.md"
     version: "1.4"
-  - source: "3927e4307447367ba74f69779dc1ab2760146b49@github.com/atom-forge/ui/book.md"
+  - source: "f4ab57463288971c7394ee0a07a04a013df17a40@github.com/atom-forge/ui/book.md"
     slug: "ui"
-    version: "0.1.2"
+    version: "0.1.3"
     archive:
       - label: "v0.0"
         version: "0.0.39"
