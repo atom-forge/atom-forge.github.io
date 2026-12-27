@@ -43,6 +43,8 @@ books:
       - label: "v0.2"
         version: "0.2.0"
         source: "0c83c10621cf1328772cacdec0366708cc06f861@github.com/atom-forge/ship/book/book.md"
+  - source: "42706bcf5177ee3f09a3a4030d5bfe115a6ad4eb@github.com/atom-forge/prezmd/book/hu/book.md"
+    version: "1.0"
 ---
 # AtomForge
 
