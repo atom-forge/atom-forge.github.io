@@ -2,8 +2,8 @@
 books:
   - source: "9bff97c399052187de6f076ea3b3736be1551108@github.com/atom-forge/bookmd-man/book/en/book.md"
     version: "1.7"
-  - source: "e414a2ced4e119284781b3765f6bf53ed15858d0@github.com/atom-forge/prezmd/book/hu/book.md"
-    version: "1.2"
+  - source: "8edd1eb922553f02b0b90c6ac4ea790959a303bf@github.com/atom-forge/prezmd/book/hu/book.md"
+    version: "1.3"
   - source: "f4ab57463288971c7394ee0a07a04a013df17a40@github.com/atom-forge/ui/book.md"
     slug: "ui"
     version: "0.1.3"
