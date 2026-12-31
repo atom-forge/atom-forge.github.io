@@ -4,9 +4,9 @@ books:
     version: "1.7"
   - source: "b8e9e4f00137b417465b0ada31feb17e9dd6403b@github.com/atom-forge/prezmd/book/hu/book.md"
     version: "1.6"
-  - source: "f4ab57463288971c7394ee0a07a04a013df17a40@github.com/atom-forge/ui/book.md"
+  - source: "bb5bbcb75c7b060136859a35e73fc2487d986f00@github.com/atom-forge/ui/book.md"
     slug: "ui"
-    version: "0.1.3"
+    version: "0.1.4"
     archive:
       - label: "v0.0"
         version: "0.0.39"
